@@ -18,7 +18,7 @@ from pyrogram import (
 
 buttons = [
     [
-        InlineKeyboardButton('⚡️DEV', url='https://albinpraveen.ml/portfolio'),
+        InlineKeyboardButton('⚡️DEV', url='https://albinpraveen.com'),
         InlineKeyboardButton('🧩 Report Bug', url='https://t.me/i_am_albin_praveen'),
     ]
     ]

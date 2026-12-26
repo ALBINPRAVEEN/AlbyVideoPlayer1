@@ -488,7 +488,7 @@ async def not_chat(_, m: Message):
     else:
         buttons = [
             [
-                InlineKeyboardButton('⚡️Developer', url='https://albinpraveen.ml/portfolio'),
+                InlineKeyboardButton('⚡️Developer', url='https://albinpraveen.com'),
                 InlineKeyboardButton('🧩 Owner', url='https://t.me/i_am_albin_praveen'),
             ]
             ]
